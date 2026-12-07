@@ -24,7 +24,7 @@ The following requirements are needed by this module:
 
 - <a name="requirement_terraform"></a> [terraform](#requirement\_terraform) (>= 1.9)
 
-- <a name="requirement_aws"></a> [aws](#requirement\_aws) (~> 5.0)
+- <a name="requirement_aws"></a> [aws](#requirement\_aws) (5.100.0)
 
 ## Providers
 
@@ -137,7 +137,7 @@ Description: Latest landing zone version published by AWS Control Tower at refre
 
 The following resources are used by this module:
 
-- [aws_controltower_landing_zone.this](https://registry.terraform.io/providers/hashicorp/aws/latest/docs/resources/controltower_landing_zone) (resource)
+- [aws_controltower_landing_zone.this](https://registry.terraform.io/providers/hashicorp/aws/5.100.0/docs/resources/controltower_landing_zone) (resource)
 
 ## Usage
 
@@ -187,7 +187,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "5.100.0"
     }
   }
 }
@@ -242,7 +242,7 @@ terraform {
   required_providers {
     aws = {
       source  = "hashicorp/aws"
-      version = "~> 5.0"
+      version = "5.100.0"
     }
   }
 }
